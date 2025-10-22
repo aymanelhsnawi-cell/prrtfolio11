@@ -1,0 +1,219 @@
+
+<!doctype html>
+
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>الأمن السيبراني في العراق — مستقبل، وظائف، دراسة، أهداف</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --glass: rgba(255,255,255,0.04);
+      --accent1: #8b5cf6;
+      --accent2: #06b6d4;
+      --text:#e6eef8;
+      --muted:#9fb3c8;
+      --glass-border: rgba(255,255,255,0.06);
+      --radius:16px;
+      font-family: "Segoe UI", Tahoma, system-ui, -apple-system, 'Noto Naskh Arabic', 'Almarai', sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      background: radial-gradient(1200px 600px at 10% 20%, rgba(139,92,246,0.12), transparent),
+                  radial-gradient(900px 500px at 90% 80%, rgba(6,182,212,0.06), transparent),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.6;
+      padding:36px;
+    }
+    .wrap{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:22px}
+    header.hero{
+      background: linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border:1px solid var(--glass-border);
+      border-radius:var(--radius);
+      padding:28px;
+      display:flex;gap:20px;align-items:center;backdrop-filter: blur(6px);
+    }
+    .hero .left{flex:1}
+    h1{font-size:clamp(20px,3vw,32px);margin-bottom:6px}
+    p.lead{color:var(--muted);font-size:15px}
+    .actions{display:flex;gap:12px;margin-top:14px}
+    .btn{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#021226;padding:10px 16px;border-radius:12px;font-weight:700;border:none;cursor:pointer;box-shadow:0 8px 30px rgba(6,182,212,0.08);}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--text);}
+    .hero .visual{width:260px;height:140px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);display:flex;align-items:center;justify-content:center;flex-shrink:0;border:1px solid var(--glass-border)}
+    .chip{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;border-radius:999px;background:linear-gradient(90deg, rgba(139,92,246,0.12), rgba(6,182,212,0.06));font-weight:600;color:var(--text)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.015), transparent);border:1px solid var(--glass-border);padding:18px;border-radius:14px}
+    .card h3{font-size:16px;margin-bottom:8px}
+    .card p{color:var(--muted);font-size:14px}
+    .roadmap{padding:18px;border-radius:14px;border:1px dashed rgba(255,255,255,0.04);}
+    .step{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+    .dot{min-width:34px;height:34px;border-radius:50%;background:linear-gradient(180deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:700}
+    .step h4{margin-bottom:6px}
+    .jobs{display:flex;flex-direction:column;gap:10px}
+    .job{display:flex;justify-content:space-between;gap:12px;padding:12px;border-radius:12px;background:var(--card);border:1px solid rgba(255,255,255,0.02)}
+    .job .meta{color:var(--muted);font-size:13px}
+    footer{display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:12px;border:1px solid var(--glass-border);background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent)}
+    @media (max-width:720px){body{padding:18px}.hero{flex-direction:column;align-items:stretch}.hero .visual{width:100%;height:160px}}
+    .card, .job, .hero{transition:transform .32s ease, box-shadow .32s ease}
+    .card:hover, .job:hover, .hero:hover{transform:translateY(-6px);box-shadow:0 18px 50px rgba(2,18,38,0.6)}
+.accent-underline{display:inline-block;padding-bottom:6px;position:relative}
+    .accent-underline:after{content:'';position:absolute;left:0;bottom:0;width:100%;height:6px;border-radius:6px;background:linear-gradient(90deg,var(--accent1),var(--accent2));opacity:0.18}
+    .search{display:flex;gap:8px;padding:8px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);background:var(--card);align-items:center}
+    .search input{background:transparent;border:0;outline:none;color:var(--text);font-size:14px}
+    .badge{display:inline-block;padding:6px 8px;border-radius:999px;border:1px solid rgba(255,255,255,0.04);font-weight:700;font-size:12px}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero" role="banner">
+      <div class="left">
+        <div class="chip">🔐 الأمن السيبراني بالعراق</div>
+        <h1>مستقبل الأمن السيبراني في العراق — وظائف، دراسة، وأهداف واضحة</h1>
+        <p class="lead">هذا الموقع مخصص لتعريف الزوار بشكل واضح وشامل على مفهوم الأمن السيبراني وأهميته في العراق، مع التركيز على فرص العمل الحكومية والخاصة، والفرق بين التخصصات.</p>
+        <div class="actions">
+          <button class="btn">ابدأ الخريطة العملية</button>
+          <button class="btn ghost">تحميل ملخص (PDF)</button>
+        </div>
+      </div>
+      <div class="visual" aria-hidden="true">
+        <svg width="220" height="110" viewBox="0 0 220 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="6" y="12" width="208" height="86" rx="10" fill="url(#g)" opacity="0.08" />
+          <g transform="translate(18,22) scale(0.9)" fill="none">
+            <rect width="168" height="66" rx="8" stroke="rgba(255,255,255,0.06)"/>
+            <path d="M8 16h40" stroke="rgba(255,255,255,0.06)" stroke-width="2"/>
+            <circle cx="140" cy="34" r="16" fill="rgba(139,92,246,0.18)"/>
+            <path d="M130 28l8 8 12-16" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+        </svg>
+      </div>
+    </header><!-- تعريف موسّع -->
+<section class="card">
+  <h3 class="accent-underline">ما هو الأمن السيبراني؟</h3>
+  <p>الأمن السيبراني هو مجموعة من التقنيات والاستراتيجيات المصممة لحماية الأنظمة الرقمية من التهديدات الإلكترونية. يهدف إلى حماية البيانات والشبكات من الاختراق أو السرقة أو التلاعب. في العراق، يزداد الاهتمام بالأمن السيبراني مع توسع التحول الرقمي في الحكومة والقطاع الخاص.</p>
+  <p>يتضمن هذا المجال الدفاع عن المؤسسات من الهجمات، بناء أنظمة محصّنة، وتدريب الكوادر على التعامل مع الحوادث السيبرانية بسرعة وكفاءة.</p>
+</section>
+
+<!-- Info cards -->
+<section class="grid" aria-label="محتوى">
+  <article class="card">
+    <h3 class="accent-underline">مستقبل المجال في العراق</h3>
+    <p>العراق مقبل على تحول رقمي كبير: البنية التحتية، المصارف، المؤسسات الحكومية، والمنشآت الأمنية ستحتاج خبراء لحماية البيانات. تزايد الطلب مستمر، وخصوصاً في الوزارات الحساسة وشركات القطاع الخاص ذات البنية التحتية الألكترونية مثل شركات الاتصال الكبيرة وشركات الانترت ومؤسسات وفرق مختصة في البرمجة وتطوير الالعاب والتطبيقات اي أن سوق العمل مفتوح أمام ذوي اختصاص الأمن السيبراني. </p>
+  </article>
+
+  <article class="card">
+    <h3 class="accent-underline">فرص العمل</h3>
+    <p>القطاع الحكومي بحاجة متزايدة إلى كوادر الأمن السيبراني. ومن أهم الجهات:</p>
+    <ul style="color:var(--muted);margin-left:16px">
+      <li>وزارة الداخلية — حماية أنظمة قواعد البيانات الأمنية.</li>
+      <li>وزارة الدفاع — حماية شبكات القيادة والسيطرة.</li>
+      <li>وزارة التعليم العالي — حماية أنظمة الجامعات الإلكترونية.</li>
+      <li>البنك المركزي العراقي — حماية المعاملات المالية.</li>
+      <li>هيئة الإعلام والاتصالات — حماية البنية التحتية للاتصالات.</li>
+    </ul>
+    <p>إضافةً إلى ذلك، الشركات الخاصة، البنوك، شركات الإنترنت، وشركات النفط والطاقة تبحث أيضاً عن مختصين.</p>
+  </article>
+
+  <article class="card">
+    <h3 class="accent-underline">الدراسة وطرق التعلم</h3>
+    <p>يمكن دراسة الأمن السيبراني في الجامعات العراقية أو عبر الإنترنت. الشهادات العالمية مثل CompTIA Security+، CEH، OSCP تفتح الأبواب للوظائف محلياً وعالمياً.</p>
+  </article>
+
+<article class="card">
+    <h3 class="accent-underline">الفرق بين هندسة وعلوم الأمن السيبراني</h3>
+    <p><strong>هندسة الأمن السيبراني:</strong>  تركز على تصميم وبناء الأنظمة الآمنة، جدران الحماية، أنظمة الكشف عن التهديدات، والهندسة الدفاعية ويتراوح معدل القبول في الجامعات الحكومية بين 75 الى 90 وفي الجامعات الاهلية بين 55 ألى 62 .
+    </p>
+    <p><strong>علوم الأمن السيبراني:</strong> تركز على فهم التهديدات، التحليل الجنائي الرقمي، اختبار الاختراق، وإدارة المخاطر.</p>
+    <p>بشكل مبسط: المهندس يبني النظام الآمن… والعالِم يحلل التهديدات ويكتشف الثغرات.</p>
+  </article>
+</section>
+
+<!-- Roadmap & Jobs -->
+<section style="display:grid;grid-template-columns:1fr 420px;gap:18px;align-items:start">
+  <div class="roadmap">
+    <h2>خريطة طريق مقترحة للنجاح (سنتين)</h2>
+    <div class="step">
+      <div class="dot">1</div>
+      <div>
+        <h4>المرحلة الأولى — أساسيات (0-4 شهور)</h4>
+        <p class="meta">شبكات، نظم تشغيل، مبادئ التشفير، ومشاريع صغيرة.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="dot">2</div>
+      <div>
+        <h4>المرحلة الثانية — شهادات ومهارات عملية (4-12 شهر)</h4>
+        <p class="meta">Network+ ثم Security+، والتعلم العملي على مختبرات مثل TryHackMe و Hack The Box.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="dot">3</div>
+      <div>
+        <h4>المرحلة الثالثة — تخصص وتجربة (1-2 سنة)</h4>
+        <p class="meta">التركيز على تخصص معين وبناء محفظة مشاريع وتقديم طلبات توظيف.</p>
+      </div>
+    </div>
+  </div>
+
+  <aside>
+    <div class="card">
+      <h3>وظائف متوقعة ومهارات مطلوبة</h3>
+      <div class="jobs">
+        <div class="job">
+          <div>
+            <strong>محلل أمن معلومات</strong>
+            <div class="meta">مراقبة نظم، كتابة تقارير، تحليل سجلات</div>
+          </div>
+          <div class="meta">القطاع الحكومي والخاص</div>
+        </div>
+        <div class="job">
+          <div>
+            <strong>مهندس شبكات مؤمنة</strong>
+            <div class="meta">تصميم جدران نارية، VPN، سياسات وصول</div>
+          </div>
+          <div class="meta">وزارة الاتصالات، شركات الإنترنت</div>
+        </div>
+        <div class="job">
+          <div>
+            <strong>مختبر اختراق أخلاقي</strong>
+            <div class="meta">اختبار تطبيقات ومواقع، تقارير استغلال</div>
+          </div>
+          <div class="meta">الوزارات الحساسة والقطاع الخاص</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="height:14px"></div>
+
+    <div class="card">
+      <h3>نصائح للتقدم في العراق</h3>
+      <ul style="color:var(--muted);margin-left:12px">
+        <li>ابدأ بمشاريع واقعية صغيرة.</li>
+        <li>انضم إلى مجتمعات تقنية محلية.</li>
+        <li>حضر ورش ودورات لتقوية سيرتك الذاتية.</li>
+      </ul>
+    </div>
+  </aside>
+</section>
+
+<footer>
+  <div>  © 2025 — دليل الأمن السيبراني في العراق تم 
+    البناء والتصميم بواسطة فجر للتقنية م.ايمن زيد </div>
+  <div style="display:flex;gap:12px;align-items:center">
+    <div class="search" role="search">
+      <input placeholder="ابحث عن موضوع أو مهارة..." aria-label="Search"/>
+    </div>
+    <div class="badge">تواصل</div>
+  </div>
+</footer>
+
+  </main>  <script>
+    document.querySelectorAll('.btn')[1].addEventListener('click', ()=>{
+      window.print();
+    });
+  </script></body>
+</html>
